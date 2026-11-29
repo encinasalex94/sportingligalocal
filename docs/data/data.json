@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:07:18.343Z",
+  "generatedAt": "2026-11-29T19:53:29.843Z",
   "team": {
     "id": "1000030",
     "name": "SPORTING DE MADERASA - BAR JUANJO"
@@ -13,43 +13,43 @@
   "standings": [
     {
       "position": 1,
-      "teamId": "1000026",
-      "teamName": "NEWTEAM- SMT",
-      "points": 19,
-      "played": 8,
+      "teamId": "1000033",
+      "teamName": "FYSOL-POSTAS",
+      "points": 21,
+      "played": 9,
       "won": 6,
-      "drawn": 1,
-      "lost": 1,
-      "goalsFor": 21,
-      "goalsAgainst": 10,
-      "goalDifference": 11,
+      "drawn": 3,
+      "lost": 0,
+      "goalsFor": 23,
+      "goalsAgainst": 6,
+      "goalDifference": 17,
       "form": [
         "G",
         "G",
-        "G",
-        "G",
+        "E",
+        "E",
         "G"
       ],
       "isOwnTeam": false
     },
     {
       "position": 2,
-      "teamId": "1000033",
-      "teamName": "FYSOL-POSTAS",
-      "points": 18,
-      "played": 8,
-      "won": 5,
-      "drawn": 3,
-      "lost": 0,
+      "teamId": "1000026",
+      "teamName": "NEWTEAM- SMT",
+      "points": 19,
+      "played": 9,
+      "won": 6,
+      "drawn": 1,
+      "lost": 2,
       "goalsFor": 21,
-      "goalsAgainst": 6,
-      "goalDifference": 15,
+      "goalsAgainst": 12,
+      "goalDifference": 9,
       "form": [
         "G",
         "G",
         "G",
-        "E",
-        "E"
+        "G",
+        "P"
       ],
       "isOwnTeam": false
     },
@@ -97,27 +97,69 @@
     },
     {
       "position": 5,
-      "teamId": "1005397",
-      "teamName": "NEWCASTLE PUB F.C.",
-      "points": 12,
-      "played": 8,
-      "won": 4,
-      "drawn": 0,
-      "lost": 4,
-      "goalsFor": 18,
-      "goalsAgainst": 13,
-      "goalDifference": 5,
+      "teamId": "1004150",
+      "teamName": "UNION CAFETERA",
+      "points": 13,
+      "played": 9,
+      "won": 3,
+      "drawn": 4,
+      "lost": 2,
+      "goalsFor": 17,
+      "goalsAgainst": 17,
+      "goalDifference": 0,
       "form": [
-        "P",
-        "P",
         "G",
         "P",
+        "G",
+        "E",
         "G"
       ],
       "isOwnTeam": false
     },
     {
       "position": 6,
+      "teamId": "1000049",
+      "teamName": "DELAPIO-40 BAR DE VINOS",
+      "points": 12,
+      "played": 9,
+      "won": 3,
+      "drawn": 3,
+      "lost": 3,
+      "goalsFor": 17,
+      "goalsAgainst": 14,
+      "goalDifference": 3,
+      "form": [
+        "E",
+        "P",
+        "E",
+        "P",
+        "G"
+      ],
+      "isOwnTeam": false
+    },
+    {
+      "position": 7,
+      "teamId": "1005397",
+      "teamName": "NEWCASTLE PUB F.C.",
+      "points": 12,
+      "played": 9,
+      "won": 4,
+      "drawn": 0,
+      "lost": 5,
+      "goalsFor": 19,
+      "goalsAgainst": 16,
+      "goalDifference": 3,
+      "form": [
+        "P",
+        "G",
+        "P",
+        "G",
+        "P"
+      ],
+      "isOwnTeam": false
+    },
+    {
+      "position": 8,
       "teamId": "1000012",
       "teamName": "RIMATEC-PUB TENESSE",
       "points": 10,
@@ -134,48 +176,6 @@
         "G",
         "G",
         "E"
-      ],
-      "isOwnTeam": false
-    },
-    {
-      "position": 7,
-      "teamId": "1004150",
-      "teamName": "UNION CAFETERA",
-      "points": 10,
-      "played": 8,
-      "won": 2,
-      "drawn": 4,
-      "lost": 2,
-      "goalsFor": 13,
-      "goalsAgainst": 15,
-      "goalDifference": -2,
-      "form": [
-        "E",
-        "G",
-        "P",
-        "G",
-        "E"
-      ],
-      "isOwnTeam": false
-    },
-    {
-      "position": 8,
-      "teamId": "1000049",
-      "teamName": "DELAPIO-40 BAR DE VINOS",
-      "points": 9,
-      "played": 8,
-      "won": 2,
-      "drawn": 3,
-      "lost": 3,
-      "goalsFor": 14,
-      "goalsAgainst": 13,
-      "goalDifference": 1,
-      "form": [
-        "P",
-        "E",
-        "P",
-        "E",
-        "P"
       ],
       "isOwnTeam": false
     },
@@ -205,18 +205,18 @@
       "teamId": "1007402",
       "teamName": "RUMANIA CF",
       "points": 7,
-      "played": 8,
+      "played": 9,
       "won": 2,
       "drawn": 1,
-      "lost": 5,
-      "goalsFor": 15,
-      "goalsAgainst": 19,
-      "goalDifference": -4,
+      "lost": 6,
+      "goalsFor": 17,
+      "goalsAgainst": 23,
+      "goalDifference": -6,
       "form": [
         "P",
         "P",
-        "P",
         "G",
+        "P",
         "P"
       ],
       "isOwnTeam": false
@@ -277,20 +277,20 @@
     {
       "homeTeam": "UNION CAFETERA",
       "awayTeam": "RUMANIA CF",
-      "homeGoals": null,
-      "awayGoals": null,
+      "homeGoals": 4,
+      "awayGoals": 2,
       "time": "10:30",
       "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-      "codActa": null
+      "codActa": "13754"
     },
     {
       "homeTeam": "NEWTEAM- SMT",
       "awayTeam": "FYSOL-POSTAS",
-      "homeGoals": null,
-      "awayGoals": null,
+      "homeGoals": 0,
+      "awayGoals": 2,
       "time": "12:00",
       "venue": "ENRIQUE MORENO - B - Hierba Artificial",
-      "codActa": null
+      "codActa": "13750"
     },
     {
       "homeTeam": "RIMATEC-PUB TENESSE",
@@ -304,11 +304,11 @@
     {
       "homeTeam": "DELAPIO-40 BAR DE VINOS",
       "awayTeam": "NEWCASTLE PUB F.C.",
-      "homeGoals": null,
-      "awayGoals": null,
+      "homeGoals": 3,
+      "awayGoals": 1,
       "time": "13:30",
       "venue": "ENRIQUE MORENO - B - Hierba Artificial",
-      "codActa": null
+      "codActa": "13752"
     },
     {
       "homeTeam": "CHESTERFIELD UNITED",
@@ -875,22 +875,22 @@
         {
           "homeTeam": "UNION CAFETERA",
           "awayTeam": "RUMANIA CF",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
+          "homeGoals": 4,
+          "awayGoals": 2,
+          "played": true,
           "time": "10:30",
           "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-          "codActa": null
+          "codActa": "13754"
         },
         {
           "homeTeam": "NEWTEAM- SMT",
           "awayTeam": "FYSOL-POSTAS",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
+          "homeGoals": 0,
+          "awayGoals": 2,
+          "played": true,
           "time": "12:00",
           "venue": "ENRIQUE MORENO - B - Hierba Artificial",
-          "codActa": null
+          "codActa": "13750"
         },
         {
           "homeTeam": "RIMATEC-PUB TENESSE",
@@ -905,12 +905,12 @@
         {
           "homeTeam": "DELAPIO-40 BAR DE VINOS",
           "awayTeam": "NEWCASTLE PUB F.C.",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
+          "homeGoals": 3,
+          "awayGoals": 1,
+          "played": true,
           "time": "13:30",
           "venue": "ENRIQUE MORENO - B - Hierba Artificial",
-          "codActa": null
+          "codActa": "13752"
         },
         {
           "homeTeam": "CHESTERFIELD UNITED",
