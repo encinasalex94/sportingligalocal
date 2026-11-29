@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:53:29.843Z",
+  "generatedAt": "2026-11-29T22:09:41.024Z",
   "team": {
     "id": "1000030",
     "name": "SPORTING DE MADERASA - BAR JUANJO"
@@ -55,6 +55,27 @@
     },
     {
       "position": 3,
+      "teamId": "1000027",
+      "teamName": "FURTIVO ARANJUEZ-BAR LAS TORKAS",
+      "points": 19,
+      "played": 9,
+      "won": 6,
+      "drawn": 1,
+      "lost": 2,
+      "goalsFor": 17,
+      "goalsAgainst": 12,
+      "goalDifference": 5,
+      "form": [
+        "G",
+        "G",
+        "G",
+        "G",
+        "E"
+      ],
+      "isOwnTeam": false
+    },
+    {
+      "position": 4,
       "teamId": "1000030",
       "teamName": "SPORTING DE MADERASA - BAR JUANJO",
       "points": 18,
@@ -73,27 +94,6 @@
         "G"
       ],
       "isOwnTeam": true
-    },
-    {
-      "position": 4,
-      "teamId": "1000027",
-      "teamName": "FURTIVO ARANJUEZ-BAR LAS TORKAS",
-      "points": 18,
-      "played": 8,
-      "won": 6,
-      "drawn": 0,
-      "lost": 2,
-      "goalsFor": 15,
-      "goalsAgainst": 10,
-      "goalDifference": 5,
-      "form": [
-        "G",
-        "G",
-        "G",
-        "G",
-        "G"
-      ],
-      "isOwnTeam": false
     },
     {
       "position": 5,
@@ -162,19 +162,19 @@
       "position": 8,
       "teamId": "1000012",
       "teamName": "RIMATEC-PUB TENESSE",
-      "points": 10,
-      "played": 8,
+      "points": 11,
+      "played": 9,
       "won": 2,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 2,
-      "goalsFor": 12,
-      "goalsAgainst": 12,
+      "goalsFor": 14,
+      "goalsAgainst": 14,
       "goalDifference": 0,
       "form": [
-        "E",
         "P",
         "G",
         "G",
+        "E",
         "E"
       ],
       "isOwnTeam": false
@@ -183,20 +183,20 @@
       "position": 9,
       "teamId": "1000025",
       "teamName": "POSTAS TAPERIA / MISTER PIXEL/LIBRERIA ALONSO",
-      "points": 7,
-      "played": 8,
+      "points": 8,
+      "played": 9,
       "won": 2,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 5,
-      "goalsFor": 6,
-      "goalsAgainst": 17,
+      "goalsFor": 7,
+      "goalsAgainst": 18,
       "goalDifference": -11,
       "form": [
         "P",
         "P",
         "P",
-        "P",
-        "G"
+        "G",
+        "E"
       ],
       "isOwnTeam": false
     },
@@ -223,6 +223,27 @@
     },
     {
       "position": 11,
+      "teamId": "1007397",
+      "teamName": "CHESTERFIELD UNITED",
+      "points": 4,
+      "played": 9,
+      "won": 0,
+      "drawn": 4,
+      "lost": 5,
+      "goalsFor": 9,
+      "goalsAgainst": 18,
+      "goalDifference": -9,
+      "form": [
+        "P",
+        "P",
+        "P",
+        "P",
+        "E"
+      ],
+      "isOwnTeam": false
+    },
+    {
+      "position": 12,
       "teamId": "1000034",
       "teamName": "J.C.R. - LA ESQUINITA DE SIMBA",
       "points": 4,
@@ -238,27 +259,6 @@
         "P",
         "P",
         "E",
-        "P"
-      ],
-      "isOwnTeam": false
-    },
-    {
-      "position": 12,
-      "teamId": "1007397",
-      "teamName": "CHESTERFIELD UNITED",
-      "points": 3,
-      "played": 8,
-      "won": 0,
-      "drawn": 3,
-      "lost": 5,
-      "goalsFor": 8,
-      "goalsAgainst": 17,
-      "goalDifference": -9,
-      "form": [
-        "E",
-        "P",
-        "P",
-        "P",
         "P"
       ],
       "isOwnTeam": false
@@ -295,11 +295,11 @@
     {
       "homeTeam": "RIMATEC-PUB TENESSE",
       "awayTeam": "FURTIVO ARANJUEZ-BAR LAS TORKAS",
-      "homeGoals": null,
-      "awayGoals": null,
-      "time": "12:10",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "time": "12:15",
       "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-      "codActa": null
+      "codActa": "13751"
     },
     {
       "homeTeam": "DELAPIO-40 BAR DE VINOS",
@@ -313,11 +313,11 @@
     {
       "homeTeam": "CHESTERFIELD UNITED",
       "awayTeam": "POSTAS TAPERIA / MISTER PIXEL/LIBRERIA ALONSO",
-      "homeGoals": null,
-      "awayGoals": null,
-      "time": "13:30",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "time": "13:50",
       "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-      "codActa": null
+      "codActa": "13753"
     }
   ],
   "rounds": [
@@ -895,12 +895,12 @@
         {
           "homeTeam": "RIMATEC-PUB TENESSE",
           "awayTeam": "FURTIVO ARANJUEZ-BAR LAS TORKAS",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
-          "time": "12:10",
+          "homeGoals": 2,
+          "awayGoals": 2,
+          "played": true,
+          "time": "12:15",
           "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-          "codActa": null
+          "codActa": "13751"
         },
         {
           "homeTeam": "DELAPIO-40 BAR DE VINOS",
@@ -915,12 +915,12 @@
         {
           "homeTeam": "CHESTERFIELD UNITED",
           "awayTeam": "POSTAS TAPERIA / MISTER PIXEL/LIBRERIA ALONSO",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
-          "time": "13:30",
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "played": true,
+          "time": "13:50",
           "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-          "codActa": null
+          "codActa": "13753"
         }
       ]
     },
