@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:46:29.464Z",
+  "generatedAt": "2026-11-29T15:07:18.343Z",
   "team": {
     "id": "1000030",
     "name": "SPORTING DE MADERASA - BAR JUANJO"
@@ -8,7 +8,7 @@
   "competition": {
     "title": "AFICIONADOS F-11, 1ª AFICIONADOS F-11",
     "season": "Temporada 2026-2027",
-    "round": "Jornada 8 (14-11-2026)"
+    "round": "Jornada 9 (29-11-2026)"
   },
   "standings": [
     {
@@ -55,6 +55,27 @@
     },
     {
       "position": 3,
+      "teamId": "1000030",
+      "teamName": "SPORTING DE MADERASA - BAR JUANJO",
+      "points": 18,
+      "played": 9,
+      "won": 6,
+      "drawn": 0,
+      "lost": 3,
+      "goalsFor": 17,
+      "goalsAgainst": 11,
+      "goalDifference": 6,
+      "form": [
+        "G",
+        "G",
+        "P",
+        "P",
+        "G"
+      ],
+      "isOwnTeam": true
+    },
+    {
+      "position": 4,
       "teamId": "1000027",
       "teamName": "FURTIVO ARANJUEZ-BAR LAS TORKAS",
       "points": 18,
@@ -73,27 +94,6 @@
         "G"
       ],
       "isOwnTeam": false
-    },
-    {
-      "position": 4,
-      "teamId": "1000030",
-      "teamName": "SPORTING DE MADERASA - BAR JUANJO",
-      "points": 15,
-      "played": 8,
-      "won": 5,
-      "drawn": 0,
-      "lost": 3,
-      "goalsFor": 11,
-      "goalsAgainst": 9,
-      "goalDifference": 2,
-      "form": [
-        "G",
-        "G",
-        "G",
-        "P",
-        "P"
-      ],
-      "isOwnTeam": true
     },
     {
       "position": 5,
@@ -226,19 +226,19 @@
       "teamId": "1000034",
       "teamName": "J.C.R. - LA ESQUINITA DE SIMBA",
       "points": 4,
-      "played": 8,
+      "played": 9,
       "won": 0,
       "drawn": 4,
-      "lost": 4,
-      "goalsFor": 8,
-      "goalsAgainst": 21,
-      "goalDifference": -13,
+      "lost": 5,
+      "goalsFor": 10,
+      "goalsAgainst": 27,
+      "goalDifference": -17,
       "form": [
         "E",
+        "P",
+        "P",
         "E",
-        "P",
-        "P",
-        "E"
+        "P"
       ],
       "isOwnTeam": false
     },
@@ -266,58 +266,58 @@
   ],
   "lastRoundResults": [
     {
-      "homeTeam": "FYSOL-POSTAS",
-      "awayTeam": "RIMATEC-PUB TENESSE",
-      "homeGoals": 2,
-      "awayGoals": 2,
-      "time": "15:30",
-      "venue": "ENRIQUE MORENO - B - Hierba Artificial",
-      "codActa": "13745"
-    },
-    {
-      "homeTeam": "NEWCASTLE PUB F.C.",
-      "awayTeam": "CHESTERFIELD UNITED",
-      "homeGoals": 3,
-      "awayGoals": 0,
-      "time": "15:30",
-      "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-      "codActa": "13747"
-    },
-    {
-      "homeTeam": "SPORTING DE MADERASA - BAR JUANJO",
-      "awayTeam": "NEWTEAM- SMT",
-      "homeGoals": 0,
-      "awayGoals": 2,
-      "time": "17:00",
-      "venue": "ENRIQUE MORENO - B - Hierba Artificial",
-      "codActa": "13744"
-    },
-    {
       "homeTeam": "J.C.R. - LA ESQUINITA DE SIMBA",
-      "awayTeam": "UNION CAFETERA",
+      "awayTeam": "SPORTING DE MADERASA - BAR JUANJO",
       "homeGoals": 2,
-      "awayGoals": 2,
-      "time": "18:30",
+      "awayGoals": 6,
+      "time": "10:30",
       "venue": "ENRIQUE MORENO - B - Hierba Artificial",
-      "codActa": "13743"
+      "codActa": "13749"
     },
     {
-      "homeTeam": "FURTIVO ARANJUEZ-BAR LAS TORKAS",
-      "awayTeam": "DELAPIO-40 BAR DE VINOS",
-      "homeGoals": 4,
-      "awayGoals": 3,
-      "time": "20:00",
-      "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-      "codActa": "13746"
-    },
-    {
-      "homeTeam": "POSTAS TAPERIA / MISTER PIXEL/LIBRERIA ALONSO",
+      "homeTeam": "UNION CAFETERA",
       "awayTeam": "RUMANIA CF",
-      "homeGoals": 1,
-      "awayGoals": 0,
-      "time": "20:00",
+      "homeGoals": null,
+      "awayGoals": null,
+      "time": "10:30",
+      "venue": "ENRIQUE MORENO - F - Hierba Artificial",
+      "codActa": null
+    },
+    {
+      "homeTeam": "NEWTEAM- SMT",
+      "awayTeam": "FYSOL-POSTAS",
+      "homeGoals": null,
+      "awayGoals": null,
+      "time": "12:00",
       "venue": "ENRIQUE MORENO - B - Hierba Artificial",
-      "codActa": "13748"
+      "codActa": null
+    },
+    {
+      "homeTeam": "RIMATEC-PUB TENESSE",
+      "awayTeam": "FURTIVO ARANJUEZ-BAR LAS TORKAS",
+      "homeGoals": null,
+      "awayGoals": null,
+      "time": "12:10",
+      "venue": "ENRIQUE MORENO - F - Hierba Artificial",
+      "codActa": null
+    },
+    {
+      "homeTeam": "DELAPIO-40 BAR DE VINOS",
+      "awayTeam": "NEWCASTLE PUB F.C.",
+      "homeGoals": null,
+      "awayGoals": null,
+      "time": "13:30",
+      "venue": "ENRIQUE MORENO - B - Hierba Artificial",
+      "codActa": null
+    },
+    {
+      "homeTeam": "CHESTERFIELD UNITED",
+      "awayTeam": "POSTAS TAPERIA / MISTER PIXEL/LIBRERIA ALONSO",
+      "homeGoals": null,
+      "awayGoals": null,
+      "time": "13:30",
+      "venue": "ENRIQUE MORENO - F - Hierba Artificial",
+      "codActa": null
     }
   ],
   "rounds": [
@@ -865,12 +865,12 @@
         {
           "homeTeam": "J.C.R. - LA ESQUINITA DE SIMBA",
           "awayTeam": "SPORTING DE MADERASA - BAR JUANJO",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
+          "homeGoals": 2,
+          "awayGoals": 6,
+          "played": true,
           "time": "10:30",
           "venue": "ENRIQUE MORENO - B - Hierba Artificial",
-          "codActa": null
+          "codActa": "13749"
         },
         {
           "homeTeam": "UNION CAFETERA",
@@ -898,7 +898,7 @@
           "homeGoals": null,
           "awayGoals": null,
           "played": false,
-          "time": "12:00",
+          "time": "12:10",
           "venue": "ENRIQUE MORENO - F - Hierba Artificial",
           "codActa": null
         },
@@ -1925,12 +1925,12 @@
       "venue": "ENRIQUE MORENO - B - Hierba Artificial",
       "isHome": false,
       "opponent": "J.C.R. - LA ESQUINITA DE SIMBA",
-      "goalsFor": null,
-      "goalsAgainst": null,
-      "played": false,
-      "result": null,
+      "goalsFor": 6,
+      "goalsAgainst": 2,
+      "played": true,
+      "result": "G",
       "penalties": null,
-      "codActa": null
+      "codActa": "13749"
     },
     {
       "round": 10,
