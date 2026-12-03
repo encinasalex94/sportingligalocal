@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T01:25:09.154Z",
+  "generatedAt": "2026-12-03T06:25:19.930Z",
   "team": {
     "id": "1000030",
     "name": "SPORTING DE MADERASA - BAR JUANJO"
@@ -106,7 +106,7 @@
       "homeTeam": "RAIMON",
       "awayTeam": "REAL SPORT",
       "homeGoals": 3,
-      "awayGoals": 3,
+      "awayGoals": 0,
       "time": "09:00",
       "venue": "ENRIQUE MORENO - F - Hierba Artificial",
       "codActa": "14210"
@@ -268,7 +268,7 @@
           "homeTeam": "RAIMON",
           "awayTeam": "REAL SPORT",
           "homeGoals": 3,
-          "awayGoals": 3,
+          "awayGoals": 0,
           "played": true,
           "time": "09:00",
           "venue": "ENRIQUE MORENO - F - Hierba Artificial",
@@ -388,8 +388,8 @@
           "homeGoals": null,
           "awayGoals": null,
           "played": false,
-          "time": "18:30",
-          "venue": "ENRIQUE MORENO - F - Hierba Artificial",
+          "time": "13:30",
+          "venue": "ENRIQUE MORENO - B - Hierba Artificial",
           "codActa": null
         },
         {
@@ -488,8 +488,8 @@
           "homeGoals": null,
           "awayGoals": null,
           "played": false,
-          "time": "13:30",
-          "venue": "ENRIQUE MORENO - B - Hierba Artificial",
+          "time": "18:30",
+          "venue": "ENRIQUE MORENO - F - Hierba Artificial",
           "codActa": null
         }
       ]
