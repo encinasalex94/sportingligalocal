@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T22:56:37.409Z",
+  "generatedAt": "2026-12-12T18:55:14.135Z",
   "team": {
     "id": "1000030",
     "name": "SPORTING DE MADERASA - BAR JUANJO"
@@ -8,7 +8,7 @@
   "competition": {
     "title": "AFICIONADOS F-11, 1ª AFICIONADOS F-11",
     "season": "Temporada 2026-2027",
-    "round": "Jornada 9 (29-11-2026)"
+    "round": "Jornada 10 (12-12-2026)"
   },
   "standings": [
     {
@@ -34,85 +34,85 @@
     },
     {
       "position": 2,
+      "teamId": "1000030",
+      "teamName": "SPORTING DE MADERASA - BAR JUANJO",
+      "points": 21,
+      "played": 10,
+      "won": 7,
+      "drawn": 0,
+      "lost": 3,
+      "goalsFor": 19,
+      "goalsAgainst": 11,
+      "goalDifference": 8,
+      "form": [
+        "G",
+        "P",
+        "P",
+        "G",
+        "G"
+      ],
+      "isOwnTeam": true
+    },
+    {
+      "position": 3,
       "teamId": "1000026",
       "teamName": "NEWTEAM- SMT",
-      "points": 19,
-      "played": 9,
+      "points": 20,
+      "played": 10,
       "won": 6,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 2,
-      "goalsFor": 21,
-      "goalsAgainst": 12,
+      "goalsFor": 22,
+      "goalsAgainst": 13,
       "goalDifference": 9,
       "form": [
         "G",
         "G",
         "G",
-        "G",
-        "P"
-      ],
-      "isOwnTeam": false
-    },
-    {
-      "position": 3,
-      "teamId": "1000027",
-      "teamName": "FURTIVO ARANJUEZ-BAR LAS TORKAS",
-      "points": 19,
-      "played": 9,
-      "won": 6,
-      "drawn": 1,
-      "lost": 2,
-      "goalsFor": 17,
-      "goalsAgainst": 12,
-      "goalDifference": 5,
-      "form": [
-        "G",
-        "G",
-        "G",
-        "G",
+        "P",
         "E"
       ],
       "isOwnTeam": false
     },
     {
       "position": 4,
-      "teamId": "1000030",
-      "teamName": "SPORTING DE MADERASA - BAR JUANJO",
-      "points": 18,
-      "played": 9,
+      "teamId": "1000027",
+      "teamName": "FURTIVO ARANJUEZ-BAR LAS TORKAS",
+      "points": 20,
+      "played": 10,
       "won": 6,
-      "drawn": 0,
-      "lost": 3,
-      "goalsFor": 17,
-      "goalsAgainst": 11,
-      "goalDifference": 6,
+      "drawn": 2,
+      "lost": 2,
+      "goalsFor": 18,
+      "goalsAgainst": 13,
+      "goalDifference": 5,
       "form": [
         "G",
         "G",
-        "P",
-        "P",
-        "G"
+        "G",
+        "E",
+        "E"
       ],
-      "isOwnTeam": true
+      "isOwnTeam": false
     },
     {
       "position": 5,
       "teamId": "1004150",
       "teamName": "UNION CAFETERA",
       "points": 13,
-      "played": 9,
+      "played": 10,
       "won": 3,
       "drawn": 4,
-      "lost": 2,
+      "lost": 3,
       "goalsFor": 17,
-      "goalsAgainst": 17,
-      "goalDifference": 0,
+      "goalsAgainst": 19,
+      "goalDifference": -2,
       "form": [
-        "G",
         "P",
         "G",
         "E",
-        "G"
+        "G",
+        "P"
       ],
       "isOwnTeam": false
     },
@@ -202,43 +202,43 @@
     },
     {
       "position": 10,
-      "teamId": "1007402",
-      "teamName": "RUMANIA CF",
+      "teamId": "1007397",
+      "teamName": "CHESTERFIELD UNITED",
       "points": 7,
-      "played": 9,
-      "won": 2,
-      "drawn": 1,
-      "lost": 6,
-      "goalsFor": 17,
-      "goalsAgainst": 23,
-      "goalDifference": -6,
+      "played": 10,
+      "won": 1,
+      "drawn": 4,
+      "lost": 5,
+      "goalsFor": 10,
+      "goalsAgainst": 18,
+      "goalDifference": -8,
       "form": [
         "P",
         "P",
-        "G",
         "P",
-        "P"
+        "E",
+        "G"
       ],
       "isOwnTeam": false
     },
     {
       "position": 11,
-      "teamId": "1007397",
-      "teamName": "CHESTERFIELD UNITED",
-      "points": 4,
-      "played": 9,
-      "won": 0,
-      "drawn": 4,
-      "lost": 5,
-      "goalsFor": 9,
-      "goalsAgainst": 18,
-      "goalDifference": -9,
+      "teamId": "1007402",
+      "teamName": "RUMANIA CF",
+      "points": 7,
+      "played": 10,
+      "won": 2,
+      "drawn": 1,
+      "lost": 7,
+      "goalsFor": 17,
+      "goalsAgainst": 24,
+      "goalDifference": -7,
       "form": [
         "P",
+        "G",
         "P",
         "P",
-        "P",
-        "E"
+        "P"
       ],
       "isOwnTeam": false
     },
@@ -266,58 +266,58 @@
   ],
   "lastRoundResults": [
     {
-      "homeTeam": "J.C.R. - LA ESQUINITA DE SIMBA",
-      "awayTeam": "SPORTING DE MADERASA - BAR JUANJO",
-      "homeGoals": 2,
-      "awayGoals": 6,
-      "time": "10:30",
-      "venue": "ENRIQUE MORENO - B - Hierba Artificial",
-      "codActa": "13749"
-    },
-    {
       "homeTeam": "UNION CAFETERA",
-      "awayTeam": "RUMANIA CF",
-      "homeGoals": 4,
-      "awayGoals": 2,
-      "time": "10:30",
-      "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-      "codActa": "13754"
-    },
-    {
-      "homeTeam": "NEWTEAM- SMT",
-      "awayTeam": "FYSOL-POSTAS",
+      "awayTeam": "SPORTING DE MADERASA - BAR JUANJO",
       "homeGoals": 0,
       "awayGoals": 2,
-      "time": "12:00",
+      "time": "15:30",
       "venue": "ENRIQUE MORENO - B - Hierba Artificial",
-      "codActa": "13750"
+      "codActa": "13755"
     },
     {
-      "homeTeam": "RIMATEC-PUB TENESSE",
-      "awayTeam": "FURTIVO ARANJUEZ-BAR LAS TORKAS",
-      "homeGoals": 2,
-      "awayGoals": 2,
-      "time": "12:15",
-      "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-      "codActa": "13751"
-    },
-    {
-      "homeTeam": "DELAPIO-40 BAR DE VINOS",
-      "awayTeam": "NEWCASTLE PUB F.C.",
-      "homeGoals": 3,
-      "awayGoals": 1,
-      "time": "13:30",
-      "venue": "ENRIQUE MORENO - B - Hierba Artificial",
-      "codActa": "13752"
-    },
-    {
-      "homeTeam": "CHESTERFIELD UNITED",
-      "awayTeam": "POSTAS TAPERIA / MISTER PIXEL/LIBRERIA ALONSO",
+      "homeTeam": "FURTIVO ARANJUEZ-BAR LAS TORKAS",
+      "awayTeam": "NEWTEAM- SMT",
       "homeGoals": 1,
       "awayGoals": 1,
-      "time": "13:50",
+      "time": "15:30",
       "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-      "codActa": "13753"
+      "codActa": "13757"
+    },
+    {
+      "homeTeam": "FYSOL-POSTAS",
+      "awayTeam": "J.C.R. - LA ESQUINITA DE SIMBA",
+      "homeGoals": null,
+      "awayGoals": null,
+      "time": "17:00",
+      "venue": "ENRIQUE MORENO - F - Hierba Artificial",
+      "codActa": null
+    },
+    {
+      "homeTeam": "RUMANIA CF",
+      "awayTeam": "CHESTERFIELD UNITED",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "time": "17:00",
+      "venue": "ENRIQUE MORENO - B - Hierba Artificial",
+      "codActa": "13760"
+    },
+    {
+      "homeTeam": "NEWCASTLE PUB F.C.",
+      "awayTeam": "RIMATEC-PUB TENESSE",
+      "homeGoals": null,
+      "awayGoals": null,
+      "time": "20:00",
+      "venue": "ENRIQUE MORENO - B - Hierba Artificial",
+      "codActa": null
+    },
+    {
+      "homeTeam": "POSTAS TAPERIA / MISTER PIXEL/LIBRERIA ALONSO",
+      "awayTeam": "DELAPIO-40 BAR DE VINOS",
+      "homeGoals": null,
+      "awayGoals": null,
+      "time": "20:00",
+      "venue": "ENRIQUE MORENO - F - Hierba Artificial",
+      "codActa": null
     }
   ],
   "rounds": [
@@ -932,22 +932,22 @@
         {
           "homeTeam": "UNION CAFETERA",
           "awayTeam": "SPORTING DE MADERASA - BAR JUANJO",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
+          "homeGoals": 0,
+          "awayGoals": 2,
+          "played": true,
           "time": "15:30",
           "venue": "ENRIQUE MORENO - B - Hierba Artificial",
-          "codActa": null
+          "codActa": "13755"
         },
         {
           "homeTeam": "FURTIVO ARANJUEZ-BAR LAS TORKAS",
           "awayTeam": "NEWTEAM- SMT",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "played": true,
           "time": "15:30",
           "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-          "codActa": null
+          "codActa": "13757"
         },
         {
           "homeTeam": "FYSOL-POSTAS",
@@ -962,12 +962,12 @@
         {
           "homeTeam": "RUMANIA CF",
           "awayTeam": "CHESTERFIELD UNITED",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
+          "homeGoals": 0,
+          "awayGoals": 1,
+          "played": true,
           "time": "17:00",
           "venue": "ENRIQUE MORENO - B - Hierba Artificial",
-          "codActa": null
+          "codActa": "13760"
         },
         {
           "homeTeam": "NEWCASTLE PUB F.C.",
@@ -1940,12 +1940,12 @@
       "venue": "ENRIQUE MORENO - B - Hierba Artificial",
       "isHome": false,
       "opponent": "UNION CAFETERA",
-      "goalsFor": null,
-      "goalsAgainst": null,
-      "played": false,
-      "result": null,
+      "goalsFor": 2,
+      "goalsAgainst": 0,
+      "played": true,
+      "result": "G",
       "penalties": null,
-      "codActa": null
+      "codActa": "13755"
     },
     {
       "round": 11,
