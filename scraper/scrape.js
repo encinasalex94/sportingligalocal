@@ -80,11 +80,23 @@ function initFirebase() {
   return firestoreDb;
 }
 
+// Devuelve un Map codActa -> nº de goles guardados en el acta de Firestore.
 async function getExistingActaIds() {
   const db = initFirebase();
-  if (!db) return new Set();
-  const snap = await db.collection('actas').listDocuments();
-  return new Set(snap.map((d) => d.id));
+  if (!db) return new Map();
+  const snap = await db.collection('actas').select('goals').get();
+  return new Map(snap.docs.map((d) => [d.id, Array.isArray(d.data().goals) ? d.data().goals.length : 0]));
+}
+
+// Un acta se considera completa (no hace falta volver a pedirla) salvo que
+// se guardara vacía cuando el partido ya tenía goles: ocurre si la federación
+// publica el resultado antes de cargar el detalle del acta. Si un admin ha
+// corregido goles a mano (goals.length > 0) nunca se vuelve a pisar.
+function actaIsComplete(existing, m) {
+  const id = String(m.codActa);
+  if (!existing.has(id)) return false;
+  const totalGoals = (m.homeGoals || 0) + (m.awayGoals || 0);
+  return existing.get(id) > 0 || totalGoals === 0;
 }
 
 async function writeMatchMetaToFirestore(ownTeamCalendar, season, prefix = 'J') {
@@ -844,13 +856,13 @@ async function runCopa(existingActaIds) {
   for (const r of copaRounds) {
     for (const m of r.matches) {
       if (!m.played || !m.codActa) continue;
-      if (existingActaIds.has(String(m.codActa))) {
+      if (actaIsComplete(existingActaIds, m)) {
         actasReutilizadas++;
         continue;
       }
       try {
         m.acta = await fetchActa(m.codActa);
-        existingActaIds.add(String(m.codActa));
+        existingActaIds.set(String(m.codActa), (m.acta && m.acta.goals ? m.acta.goals.length : 0));
         actasNuevas++;
         await sleep(REQUEST_DELAY_MS);
       } catch (err) {
@@ -994,7 +1006,7 @@ async function main() {
   for (const r of ligaRounds) {
     for (const m of r.matches) {
       if (!m.played || !m.codActa) continue;
-      if (existingActaIds.has(String(m.codActa))) {
+      if (actaIsComplete(existingActaIds, m)) {
         actasReutilizadas++;
         continue; // ya está en Firestore, no hace falta volver a pedirla ni reescribirla
       }
