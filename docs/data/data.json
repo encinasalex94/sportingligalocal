@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:01:03.792Z",
+  "generatedAt": "2026-12-13T05:08:33.987Z",
   "team": {
     "id": "1000030",
     "name": "SPORTING DE MADERASA - BAR JUANJO"
@@ -97,6 +97,27 @@
     },
     {
       "position": 5,
+      "teamId": "1000049",
+      "teamName": "DELAPIO-40 BAR DE VINOS",
+      "points": 15,
+      "played": 10,
+      "won": 4,
+      "drawn": 3,
+      "lost": 3,
+      "goalsFor": 20,
+      "goalsAgainst": 15,
+      "goalDifference": 5,
+      "form": [
+        "P",
+        "E",
+        "P",
+        "G",
+        "G"
+      ],
+      "isOwnTeam": false
+    },
+    {
+      "position": 6,
       "teamId": "1004150",
       "teamName": "UNION CAFETERA",
       "points": 13,
@@ -113,27 +134,6 @@
         "E",
         "G",
         "P"
-      ],
-      "isOwnTeam": false
-    },
-    {
-      "position": 6,
-      "teamId": "1000049",
-      "teamName": "DELAPIO-40 BAR DE VINOS",
-      "points": 12,
-      "played": 9,
-      "won": 3,
-      "drawn": 3,
-      "lost": 3,
-      "goalsFor": 17,
-      "goalsAgainst": 14,
-      "goalDifference": 3,
-      "form": [
-        "E",
-        "P",
-        "E",
-        "P",
-        "G"
       ],
       "isOwnTeam": false
     },
@@ -184,19 +184,19 @@
       "teamId": "1000025",
       "teamName": "POSTAS TAPERIA / MISTER PIXEL/LIBRERIA ALONSO",
       "points": 8,
-      "played": 9,
+      "played": 10,
       "won": 2,
       "drawn": 2,
-      "lost": 5,
-      "goalsFor": 7,
-      "goalsAgainst": 18,
-      "goalDifference": -11,
+      "lost": 6,
+      "goalsFor": 8,
+      "goalsAgainst": 21,
+      "goalDifference": -13,
       "form": [
         "P",
         "P",
-        "P",
         "G",
-        "E"
+        "E",
+        "P"
       ],
       "isOwnTeam": false
     },
@@ -313,11 +313,11 @@
     {
       "homeTeam": "POSTAS TAPERIA / MISTER PIXEL/LIBRERIA ALONSO",
       "awayTeam": "DELAPIO-40 BAR DE VINOS",
-      "homeGoals": null,
-      "awayGoals": null,
+      "homeGoals": 1,
+      "awayGoals": 3,
       "time": "20:00",
       "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-      "codActa": null
+      "codActa": "13759"
     }
   ],
   "rounds": [
@@ -982,12 +982,12 @@
         {
           "homeTeam": "POSTAS TAPERIA / MISTER PIXEL/LIBRERIA ALONSO",
           "awayTeam": "DELAPIO-40 BAR DE VINOS",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
+          "homeGoals": 1,
+          "awayGoals": 3,
+          "played": true,
           "time": "20:00",
           "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-          "codActa": null
+          "codActa": "13759"
         }
       ]
     },
