@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T11:50:17.783Z",
+  "generatedAt": "2026-12-14T03:19:53.334Z",
   "team": {
     "id": "1000030",
     "name": "SPORTING DE MADERASA - BAR JUANJO"
@@ -118,6 +118,27 @@
     },
     {
       "position": 6,
+      "teamId": "1000012",
+      "teamName": "RIMATEC-PUB TENESSE",
+      "points": 14,
+      "played": 10,
+      "won": 3,
+      "drawn": 5,
+      "lost": 2,
+      "goalsFor": 18,
+      "goalsAgainst": 15,
+      "goalDifference": 3,
+      "form": [
+        "G",
+        "G",
+        "E",
+        "E",
+        "G"
+      ],
+      "isOwnTeam": false
+    },
+    {
+      "position": 7,
       "teamId": "1004150",
       "teamName": "UNION CAFETERA",
       "points": 13,
@@ -138,44 +159,23 @@
       "isOwnTeam": false
     },
     {
-      "position": 7,
+      "position": 8,
       "teamId": "1005397",
       "teamName": "NEWCASTLE PUB F.C.",
       "points": 12,
-      "played": 9,
+      "played": 10,
       "won": 4,
       "drawn": 0,
-      "lost": 5,
-      "goalsFor": 19,
-      "goalsAgainst": 16,
-      "goalDifference": 3,
-      "form": [
-        "P",
-        "G",
-        "P",
-        "G",
-        "P"
-      ],
-      "isOwnTeam": false
-    },
-    {
-      "position": 8,
-      "teamId": "1000012",
-      "teamName": "RIMATEC-PUB TENESSE",
-      "points": 11,
-      "played": 9,
-      "won": 2,
-      "drawn": 5,
-      "lost": 2,
-      "goalsFor": 14,
-      "goalsAgainst": 14,
+      "lost": 6,
+      "goalsFor": 20,
+      "goalsAgainst": 20,
       "goalDifference": 0,
       "form": [
+        "G",
         "P",
         "G",
-        "G",
-        "E",
-        "E"
+        "P",
+        "P"
       ],
       "isOwnTeam": false
     },
@@ -304,11 +304,11 @@
     {
       "homeTeam": "NEWCASTLE PUB F.C.",
       "awayTeam": "RIMATEC-PUB TENESSE",
-      "homeGoals": null,
-      "awayGoals": null,
+      "homeGoals": 1,
+      "awayGoals": 4,
       "time": "20:00",
       "venue": "ENRIQUE MORENO - B - Hierba Artificial",
-      "codActa": null
+      "codActa": "13758"
     },
     {
       "homeTeam": "POSTAS TAPERIA / MISTER PIXEL/LIBRERIA ALONSO",
@@ -972,12 +972,12 @@
         {
           "homeTeam": "NEWCASTLE PUB F.C.",
           "awayTeam": "RIMATEC-PUB TENESSE",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
+          "homeGoals": 1,
+          "awayGoals": 4,
+          "played": true,
           "time": "20:00",
           "venue": "ENRIQUE MORENO - B - Hierba Artificial",
-          "codActa": null
+          "codActa": "13758"
         },
         {
           "homeTeam": "POSTAS TAPERIA / MISTER PIXEL/LIBRERIA ALONSO",
