@@ -183,8 +183,13 @@ function standingsRowsHtml(standings) {
         })
         .join('');
 
+      // Copa: los 16 primeros pasan a octavos (se marcan en verde, con una
+      // línea de corte tras el 16º).
+      const qualifies = isCopa() && row.position <= COPA_QUALIFY_SPOTS;
+      const cutLine = isCopa() && row.position === COPA_QUALIFY_SPOTS;
+      const rowClass = [row.isOwnTeam ? 'own-row' : '', qualifies ? 'qualifies' : '', cutLine ? 'cut-line' : ''].filter(Boolean).join(' ');
       return `
-        <tr class="${row.isOwnTeam ? 'own-row' : ''}">
+        <tr class="${rowClass}">
           <td>${row.position}</td>
           <td class="cell-team">${row.teamName}</td>
           <td><strong>${row.points}</strong></td>
@@ -264,6 +269,9 @@ function computeStandingsAsOf(rounds, roundNumber, officialStandings) {
 
 // Copa: fase regular (todos contra "todos" en 4 jornadas, una única tabla) y
 // después eliminatorias (octavos, cuartos, semifinales y final).
+// Equipos que pasan de la fase regular de la Copa a octavos.
+const COPA_QUALIFY_SPOTS = 16;
+
 function isCopa() {
   return window.CURRENT_COMPETITION_TYPE === 'copa';
 }
@@ -284,6 +292,25 @@ function roundTitle(r) {
 function renderStandings(standings, options = {}) {
   const tbody = document.getElementById('standings-body');
   tbody.innerHTML = standingsRowsHtml(standings);
+  renderStandingsLegend();
+}
+
+// Leyenda bajo la tabla (solo Copa): qué significa la franja verde.
+function renderStandingsLegend() {
+  const capture = document.getElementById('clasificacion-capture');
+  if (!capture) return;
+  let legend = document.getElementById('standings-legend');
+  if (!isCopa()) {
+    if (legend) legend.remove();
+    return;
+  }
+  if (!legend) {
+    legend = document.createElement('p');
+    legend.id = 'standings-legend';
+    legend.className = 'standings-legend';
+    capture.appendChild(legend);
+  }
+  legend.innerHTML = `<span class="legend-swatch"></span> Los ${COPA_QUALIFY_SPOTS} primeros se clasifican para octavos de final`;
 }
 
 function renderMatchCard(m, roundNumber, roundDate) {

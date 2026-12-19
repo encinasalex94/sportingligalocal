@@ -1791,3 +1791,32 @@ details.admin-panel[open] summary.admin-panel-title {
 .capture-mode td.cell-team,
 .capture-mode th.col-team { text-align: left !important; padding-left: 16px !important; padding-right: 16px !important; }
 .capture-mode table.standings tbody tr.own-row td { background: #eef3fb; }
+
+
+/* Copa: franja verde para los 16 equipos que se clasifican */
+table.standings tbody tr.qualifies td:first-child {
+  box-shadow: inset 4px 0 0 #1f9d55;
+}
+table.standings tbody tr.qualifies td { background-color: rgba(31, 157, 85, 0.07); }
+table.standings tbody tr.qualifies.own-row td { background-color: rgba(31, 157, 85, 0.16); }
+table.standings tbody tr.cut-line td { border-bottom: 2px dashed #1f9d55; }
+.standings-legend {
+  margin: 12px 2px 0;
+  font-size: var(--fs-sm, 13px);
+  color: #56698c;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.standings-legend .legend-swatch {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  background: rgba(31, 157, 85, 0.35);
+  border-left: 4px solid #1f9d55;
+  box-sizing: border-box;
+  flex: none;
+}
+/* En la imagen exportada se conserva la franja (el modo captura quita sombras) */
+.capture-mode table.standings tbody tr.qualifies td:first-child { box-shadow: inset 4px 0 0 #1f9d55 !important; }
