@@ -215,12 +215,14 @@ export async function getPlayerSeasonStats(season, jornadasDisputadas, teamPoint
   // perdimos), para el "Puntos por Jornada" de más abajo.
   const attendanceSnap = await getDocs(collection(db, 'attendance'));
   attendanceSnap.forEach((docSnap) => {
-    if (!docSnap.id.startsWith(`${season}_J`)) return;
-    const round = Number(docSnap.id.slice(`${season}_J`.length));
-    // Solo cuentan las jornadas ya disputadas (si no, marcar la asistencia
+    // Liga: 2026-2027_J3 · Copa: 2026-2027_C3
+    const m = docSnap.id.match(new RegExp(`^${season}_([JC])(\\d+)$`));
+    if (!m) return;
+    const key = `${m[1]}${Number(m[2])}`;
+    // Solo cuentan los partidos ya disputados (si no, marcar la asistencia
     // de un partido futuro daría %PJ por encima del 100%).
-    if (teamPointsByRound && teamPointsByRound[round] == null) return;
-    const teamPoints = (teamPointsByRound && teamPointsByRound[round] != null) ? teamPointsByRound[round] : null;
+    if (teamPointsByRound && teamPointsByRound[key] == null) return;
+    const teamPoints = (teamPointsByRound && teamPointsByRound[key] != null) ? teamPointsByRound[key] : null;
     (docSnap.data().playerIds || []).forEach((pid) => {
       if (!stats.has(pid)) return;
       stats.get(pid).partidosJugados += 1;
@@ -228,12 +230,12 @@ export async function getPlayerSeasonStats(season, jornadasDisputadas, teamPoint
     });
   });
 
-  // Goles y asistencias de gol, desde las actas de Liga de esta temporada.
+  // Goles y asistencias de gol, desde las actas de Liga Y Copa de esta temporada.
   const actasSnap = await getDocs(collection(db, 'actas'));
   const byName = new Map(roster.map((p) => [p.name, p.id]));
   actasSnap.forEach((docSnap) => {
     const acta = docSnap.data();
-    if (acta.season !== season || acta.competition !== 'liga') return;
+    if (acta.season !== season || (acta.competition !== 'liga' && acta.competition !== 'copa')) return;
     (acta.goals || []).forEach((g) => {
       if (g.ownGoal) return;
       const scorerId = byName.get(g.scorer);
@@ -250,7 +252,7 @@ export async function getPlayerSeasonStats(season, jornadasDisputadas, teamPoint
   const votesSnap = await getDocs(query(collectionGroup(db, 'votes')));
   votesSnap.forEach((docSnap) => {
     const matchId = docSnap.ref.parent.parent.id;
-    if (!matchId.startsWith(`${season}_J`)) return;
+    if (!matchId.startsWith(`${season}_J`) && !matchId.startsWith(`${season}_C`)) return;
     const { ratedId, rating } = docSnap.data();
     if (!stats.has(ratedId) || typeof rating !== 'number') return;
     stats.get(ratedId).sumaValoracion += rating;
@@ -304,30 +306,35 @@ const CURRENT_LEAGUE_SEASON = '2026-2027';
 
 async function recomputeScorersFromActas() {
   const snap = await getDocs(collection(db, 'actas'));
-  const tally = new Map(); // nombre del jugador -> { player, team, goals, penalties, isOwnTeam }
+  const leagueTally = new Map(); // goleadores del grupo (Liga)
+  const ownTally = new Map();    // goleadores del Sporting (Liga + Copa)
+
+  function add(map, acta, g, teamName) {
+    if (!map.has(g.scorer)) {
+      map.set(g.scorer, { player: g.scorer, team: teamName, goals: 0, penalties: 0, isOwnTeam: isOwn(teamName) });
+    }
+    const entry = map.get(g.scorer);
+    entry.goals += 1;
+    if (g.penalty) entry.penalties += 1;
+  }
 
   snap.forEach((docSnap) => {
     const acta = docSnap.data();
-    // Los "Goleadores" son de la Liga de la temporada en curso — ni de
-    // temporadas anteriores ni de la Copa (competición aparte).
-    if (acta.season !== CURRENT_LEAGUE_SEASON || acta.competition !== 'liga') return;
+    // Temporada en curso: el grupo (máximos goleadores) es solo de Liga; los
+    // goles del Sporting suman Liga + Copa.
+    if (acta.season !== CURRENT_LEAGUE_SEASON || (acta.competition !== 'liga' && acta.competition !== 'copa')) return;
 
     (acta.goals || []).forEach((g) => {
       if (g.ownGoal || !g.scorer) return;
       const scoredForHome = isPlayerInTeamSide(acta.home, g.scorer);
       const teamName = scoredForHome ? acta.homeTeam : acta.awayTeam;
-      if (!tally.has(g.scorer)) {
-        tally.set(g.scorer, { player: g.scorer, team: teamName, goals: 0, penalties: 0, isOwnTeam: isOwn(teamName) });
-      }
-      const entry = tally.get(g.scorer);
-      entry.goals += 1;
-      if (g.penalty) entry.penalties += 1;
+      if (acta.competition === 'liga') add(leagueTally, acta, g, teamName);
+      if (isOwn(teamName)) add(ownTally, acta, g, teamName);
     });
   });
 
-  const all = Array.from(tally.values()).sort((a, b) => b.goals - a.goals);
-  const topScorers = all.slice(0, 20);
-  const ownTeamScorers = all.filter((s) => s.isOwnTeam).sort((a, b) => b.goals - a.goals);
+  const topScorers = Array.from(leagueTally.values()).sort((a, b) => b.goals - a.goals).slice(0, 20);
+  const ownTeamScorers = Array.from(ownTally.values()).sort((a, b) => b.goals - a.goals);
 
   await setDoc(doc(db, 'scorers', 'current'), { topScorers, ownTeamScorers, updatedAt: Date.now() });
 }

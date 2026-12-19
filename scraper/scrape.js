@@ -178,28 +178,33 @@ async function recomputeScorersFromFirestoreActas() {
   if (!db) return { written: false };
 
   const snap = await db.collection('actas').get();
-  const tally = new Map();
+  const leagueTally = new Map(); // goleadores del grupo (solo Liga)
+  const ownTally = new Map();    // goleadores del Sporting (Liga + Copa)
+
+  function add(map, g, teamName) {
+    if (!map.has(g.scorer)) {
+      map.set(g.scorer, { player: g.scorer, team: teamName, goals: 0, penalties: 0, isOwnTeam: isOwnTeamName(teamName) });
+    }
+    const entry = map.get(g.scorer);
+    entry.goals += 1;
+    if (g.penalty) entry.penalties += 1;
+  }
 
   snap.forEach((docSnap) => {
     const acta = docSnap.data();
-    if (acta.season !== CONFIG.temporadaTexto || acta.competition !== 'liga') return;
+    if (acta.season !== CONFIG.temporadaTexto || (acta.competition !== 'liga' && acta.competition !== 'copa')) return;
 
     (acta.goals || []).forEach((g) => {
       if (g.ownGoal || !g.scorer) return;
       const scoredForHome = isPlayerInActaSide(acta.home, g.scorer);
       const teamName = scoredForHome ? acta.homeTeam : acta.awayTeam;
-      if (!tally.has(g.scorer)) {
-        tally.set(g.scorer, { player: g.scorer, team: teamName, goals: 0, penalties: 0, isOwnTeam: isOwnTeamName(teamName) });
-      }
-      const entry = tally.get(g.scorer);
-      entry.goals += 1;
-      if (g.penalty) entry.penalties += 1;
+      if (acta.competition === 'liga') add(leagueTally, g, teamName);
+      if (isOwnTeamName(teamName)) add(ownTally, g, teamName);
     });
   });
 
-  const all = Array.from(tally.values()).sort((a, b) => b.goals - a.goals);
-  const topScorers = all.slice(0, 20);
-  const ownTeamScorers = all.filter((s) => s.isOwnTeam).sort((a, b) => b.goals - a.goals);
+  const topScorers = Array.from(leagueTally.values()).sort((a, b) => b.goals - a.goals).slice(0, 20);
+  const ownTeamScorers = Array.from(ownTally.values()).sort((a, b) => b.goals - a.goals);
 
   await writeScorersToFirestore(topScorers, ownTeamScorers);
   return { written: true, topScorers: topScorers.length, ownTeamScorers: ownTeamScorers.length };

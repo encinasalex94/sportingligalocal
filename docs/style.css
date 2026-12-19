@@ -1822,3 +1822,5 @@ table.standings tbody tr.cut-line td { border-bottom: 2px dashed #1f9d55; }
 }
 /* En la imagen exportada se conserva la franja (el modo captura quita sombras) */
 .capture-mode table.standings tbody tr.qualifies td:first-child { box-shadow: inset 4px 0 0 #1f9d55 !important; }
+
+.section-title .title-note { display:block; font-family: var(--font-mono, monospace); font-size: var(--fs-sm, 13px); font-weight: 400; letter-spacing: 0; color: #56698c; margin-top: 4px; text-transform: none; }

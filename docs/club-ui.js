@@ -776,7 +776,8 @@ function toggleSection(sectionId, dividerId, show) {
 }
 
 function applySectionVisibility() {
-  const viewingLiga = window.CURRENT_COMPETITION_TYPE === 'liga';
+  // Goleadores y estadísticas del equipo suman Liga + Copa: se ven en ambas.
+  const viewingLiga = window.CURRENT_COMPETITION_TYPE === 'liga' || window.CURRENT_COMPETITION_TYPE === 'copa';
   const showGoleadores = viewingLiga; // público, ya no depende de sesión
 
   renderStandingsShareButton();
@@ -931,19 +932,34 @@ async function renderPlayerStats() {
     if (shareBtn) shareBtn.addEventListener('click', shareStatsTableAsImage);
   }
 
-  const jornadasDisputadas = (data.ownTeamCalendar || []).filter((m) => m.played).length;
-  if (sub) sub.textContent = `Temporada ${data.season || ''} · ${jornadasDisputadas} jornada${jornadasDisputadas === 1 ? '' : 's'} disputada${jornadasDisputadas === 1 ? '' : 's'}`;
-
-  // Puntos que sacó el EQUIPO en cada jornada (3 ganado, 1 empatado, 0
-  // perdido) — para el "Puntos por Jornada" de cada jugador, que refleja
-  // cómo le fue al equipo en los partidos que él disputó.
-  const teamPointsByRound = {};
-  (data.ownTeamCalendar || []).forEach((m) => {
-    if (!m.played) return;
-    teamPointsByRound[m.round] = m.result === 'G' ? 3 : m.result === 'E' ? 1 : 0;
-  });
-
+  // Liga + Copa de la temporada en curso (estadísticas conjuntas, vengas de la
+  // vista que vengas).
   body.innerHTML = '<tr><td colspan="8" class="sb-empty" style="padding:14px;">Cargando…</td></tr>';
+  let ligaData = window.LIVE_SEASON_DATA || data;
+  let copaData = null;
+  try {
+    if (window.getCompetitionData) {
+      ligaData = await window.getCompetitionData(SEASON, 'liga');
+      copaData = await window.getCompetitionData(SEASON, 'copa').catch(() => null);
+    }
+  } catch (err) {
+    console.error('No se pudieron cargar los datos de Liga/Copa para estadísticas:', err);
+  }
+
+  // Puntos que sacó el EQUIPO en cada partido (3 ganado, 1 empatado, 0
+  // perdido), con clave J<n> (Liga) o C<n> (Copa) — para el "Puntos por
+  // partido" de cada jugador, que refleja cómo le fue al equipo en los
+  // partidos que él disputó.
+  const teamPointsByRound = {};
+  let jornadasDisputadas = 0;
+  [['J', ligaData], ['C', copaData]].forEach(([prefix, d]) => {
+    ((d && d.ownTeamCalendar) || []).forEach((m) => {
+      if (!m.played) return;
+      jornadasDisputadas += 1;
+      teamPointsByRound[`${prefix}${m.round}`] = m.result === 'G' ? 3 : m.result === 'E' ? 1 : 0;
+    });
+  });
+  if (sub) sub.textContent = `Temporada ${data.season || ''} · Liga + Copa · ${jornadasDisputadas} partido${jornadasDisputadas === 1 ? '' : 's'} disputado${jornadasDisputadas === 1 ? '' : 's'}`;
 
   try {
     const stats = await getPlayerSeasonStats(SEASON, jornadasDisputadas, teamPointsByRound);

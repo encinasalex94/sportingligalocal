@@ -443,6 +443,9 @@ async function getTypeData(seasonLabel, type) {
   return data;
 }
 
+// club-ui.js necesita los datos de Liga y Copa a la vez (estadísticas conjuntas).
+window.getCompetitionData = getTypeData;
+
 function applyView(seasonLabel, type, data) {
   window.CURRENT_SEASON_LABEL = seasonLabel;
   window.CURRENT_COMPETITION_TYPE = type;
