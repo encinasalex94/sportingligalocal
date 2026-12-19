@@ -48,5 +48,9 @@ jobs:
             echo "Sin cambios en los datos, no hay nada que commitear."
           else
             git commit -m "Actualiza datos del club [bot]"
-            git push
+            # Si alguien ha subido cambios mientras corría el scraper, se reintegran antes de subir.
+            for i in 1 2 3; do
+              git pull --rebase -X theirs origin main && git push && break
+              sleep 5
+            done
           fi
