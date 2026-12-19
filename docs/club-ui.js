@@ -1053,7 +1053,9 @@ function openEditActaModal(codActa, acta) {
     const goalsTags = entry.goals
       .map((g, i) => `
         <span class="player-goal-tag" data-goal-idx="${i}">
-          ⚽ ${g.minute != null ? g.minute + "'" : ''}${g.assistKey ? ` (asist. ${shortName(players.find((x) => x.key === g.assistKey)?.name || '')})` : ''}
+          <button type="button" class="goal-tag-edit" data-edit-goal="${p.key}" data-idx="${i}" title="Editar minuto / asistencia">
+            ⚽ ${g.minute != null ? g.minute + "'" : ''}${g.assistKey ? ` (asist. ${shortName(players.find((x) => x.key === g.assistKey)?.name || '')})` : ' (+ asist.)'}
+          </button>
           <button type="button" data-remove-goal="${p.key}" data-idx="${i}">✕</button>
         </span>
       `).join('');
@@ -1093,6 +1095,9 @@ function openEditActaModal(codActa, acta) {
     document.querySelectorAll('[data-add-red]').forEach((btn) => {
       btn.addEventListener('click', () => { state.get(btn.dataset.addRed).card = { type: 'roja', minute: null }; renderPlayerList(); });
     });
+    document.querySelectorAll('[data-edit-goal]').forEach((btn) => {
+      btn.addEventListener('click', () => openMiniGoalForm(btn.dataset.editGoal, Number(btn.dataset.idx)));
+    });
     document.querySelectorAll('[data-remove-goal]').forEach((btn) => {
       btn.addEventListener('click', () => {
         state.get(btn.dataset.removeGoal).goals.splice(Number(btn.dataset.idx), 1);
@@ -1104,29 +1109,34 @@ function openEditActaModal(codActa, acta) {
     });
   }
 
-  function openMiniGoalForm(scorerKey) {
+  // goalIdx != null → se edita un gol que ya existe (minuto / asistencia)
+  // sin tener que borrarlo y volver a crearlo.
+  function openMiniGoalForm(scorerKey, goalIdx = null) {
     const scorer = players.find((p) => p.key === scorerKey);
+    const editing = goalIdx != null ? state.get(scorerKey).goals[goalIdx] : null;
     // La asistencia solo puede venir de un compañero del mismo equipo.
     const assistOptions = players.filter((p) => p.team === scorer.team && p.key !== scorerKey);
     openClubModal(`
       <h3 class="club-modal-title">Gol de ${scorer.name}</h3>
       <div class="field-group">
         <label class="field-label">Minuto (opcional)</label>
-        <input type="number" min="0" id="mini-goal-minute" class="club-select" placeholder="ej. 35" />
+        <input type="number" min="0" id="mini-goal-minute" class="club-select" placeholder="ej. 35" value="${editing && editing.minute != null ? editing.minute : ''}" />
       </div>
       <div class="field-group">
         <label class="field-label">Asistencia (opcional)</label>
         <select id="mini-goal-assist" class="club-select">
           <option value="">-- sin asistencia --</option>
-          ${assistOptions.map((p) => `<option value="${p.key}">${p.name}</option>`).join('')}
+          ${assistOptions.map((p) => `<option value="${p.key}" ${editing && editing.assistKey === p.key ? 'selected' : ''}>${p.name}</option>`).join('')}
         </select>
       </div>
-      <button class="acta-btn acta-btn-alt club-submit" id="mini-goal-save">Añadir gol</button>
+      <button class="acta-btn acta-btn-alt club-submit" id="mini-goal-save">${editing ? 'Guardar gol' : 'Añadir gol'}</button>
     `);
     document.getElementById('mini-goal-save').addEventListener('click', () => {
       const minute = document.getElementById('mini-goal-minute').value;
       const assistKey = document.getElementById('mini-goal-assist').value || null;
-      state.get(scorerKey).goals.push({ minute: minute ? Number(minute) : null, assistKey });
+      const goal = { minute: minute ? Number(minute) : null, assistKey };
+      if (editing) state.get(scorerKey).goals[goalIdx] = goal;
+      else state.get(scorerKey).goals.push(goal);
       reopenMainModal();
     });
   }
@@ -1139,7 +1149,7 @@ function openEditActaModal(codActa, acta) {
     openClubModal(`
       <h3 class="club-modal-title">Editar acta</h3>
       <p class="club-modal-sub">${shortName(homeTeamName)} vs ${shortName(awayTeamName)}</p>
-      <div class="admin-panel-title">Goles y tarjetas — toca un jugador</div>
+      <div class="admin-panel-title">Goles y tarjetas — toca un gol para añadir o cambiar su asistencia</div>
       <ul id="acta-players-list" class="player-result-list"></ul>
       <div id="acta-edit-error" class="club-error"></div>
       <button class="acta-btn acta-btn-alt club-submit" id="acta-edit-save">Guardar cambios</button>

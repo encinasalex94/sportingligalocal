@@ -1824,3 +1824,10 @@ table.standings tbody tr.cut-line td { border-bottom: 2px dashed #1f9d55; }
 .capture-mode table.standings tbody tr.qualifies td:first-child { box-shadow: inset 4px 0 0 #1f9d55 !important; }
 
 .section-title .title-note { display:block; font-family: var(--font-mono, monospace); font-size: var(--fs-sm, 13px); font-weight: 400; letter-spacing: 0; color: #56698c; margin-top: 4px; text-transform: none; }
+
+/* Gol ya anotado: tocable para editar minuto / asistencia */
+.player-goal-tag .goal-tag-edit {
+  background: none; border: 0; padding: 0; margin: 0;
+  font: inherit; color: inherit; cursor: pointer;
+  text-decoration: underline dotted; text-underline-offset: 3px;
+}
