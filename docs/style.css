@@ -1797,8 +1797,10 @@ details.admin-panel[open] summary.admin-panel-title {
 table.standings tbody tr.qualifies td:first-child {
   box-shadow: inset 4px 0 0 #1f9d55;
 }
-table.standings tbody tr.qualifies td { background-color: rgba(31, 157, 85, 0.07); }
-table.standings tbody tr.qualifies.own-row td { background-color: rgba(31, 157, 85, 0.16); }
+/* Colores OPACOS: las columnas fijas (# y equipo) no pueden ser transparentes
+   o las columnas que se desplazan por debajo se verían a través. */
+table.standings tbody tr.qualifies td { background-color: #f0f8f3; }
+table.standings tbody tr.qualifies.own-row td { background-color: #dcede4; }
 table.standings tbody tr.cut-line td { border-bottom: 2px dashed #1f9d55; }
 .standings-legend {
   margin: 12px 2px 0;
