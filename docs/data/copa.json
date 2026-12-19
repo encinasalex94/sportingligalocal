@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:32:47.219Z",
+  "generatedAt": "2026-12-19T18:38:28.209Z",
   "team": {
     "id": "1000030",
     "name": "SPORTING DE MADERASA - BAR JUANJO"
@@ -42,11 +42,11 @@
     {
       "homeTeam": "MAGREB UNITED",
       "awayTeam": "SPORTING DE MADERASA - BAR JUANJO",
-      "homeGoals": null,
-      "awayGoals": null,
+      "homeGoals": 1,
+      "awayGoals": 3,
       "time": "17:00",
       "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-      "codActa": null
+      "codActa": "14219"
     },
     {
       "homeTeam": "INTER DE SÉK-SHOTS",
@@ -141,11 +141,11 @@
     {
       "homeTeam": "EUROGALLO FC",
       "awayTeam": "SASA LEGENDS",
-      "homeGoals": null,
-      "awayGoals": null,
+      "homeGoals": 2,
+      "awayGoals": 1,
       "time": "15:30",
       "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-      "codActa": null
+      "codActa": "14231"
     },
     {
       "homeTeam": "NEWCASTLE PUB F.C.",
@@ -365,12 +365,12 @@
         {
           "homeTeam": "MAGREB UNITED",
           "awayTeam": "SPORTING DE MADERASA - BAR JUANJO",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
+          "homeGoals": 1,
+          "awayGoals": 3,
+          "played": true,
           "time": "17:00",
           "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-          "codActa": null
+          "codActa": "14219"
         },
         {
           "homeTeam": "INTER DE SÉK-SHOTS",
@@ -475,12 +475,12 @@
         {
           "homeTeam": "EUROGALLO FC",
           "awayTeam": "SASA LEGENDS",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
+          "homeGoals": 2,
+          "awayGoals": 1,
+          "played": true,
           "time": "15:30",
           "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-          "codActa": null
+          "codActa": "14231"
         },
         {
           "homeTeam": "NEWCASTLE PUB F.C.",
@@ -855,12 +855,12 @@
       "venue": "ENRIQUE MORENO - F - Hierba Artificial",
       "isHome": false,
       "opponent": "MAGREB UNITED",
-      "goalsFor": null,
-      "goalsAgainst": null,
-      "played": false,
-      "result": null,
+      "goalsFor": 3,
+      "goalsAgainst": 1,
+      "played": true,
+      "result": "G",
       "penalties": null,
-      "codActa": null
+      "codActa": "14219"
     },
     {
       "round": 3,
