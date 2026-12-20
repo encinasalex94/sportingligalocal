@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:59:30.613Z",
+  "generatedAt": "2026-12-20T15:36:49.260Z",
   "team": {
     "id": "1000030",
     "name": "SPORTING DE MADERASA - BAR JUANJO"
@@ -105,11 +105,11 @@
     {
       "homeTeam": "ATLAS LEGENDS",
       "awayTeam": "NEWTEAM- SMT",
-      "homeGoals": null,
-      "awayGoals": null,
+      "homeGoals": 0,
+      "awayGoals": 5,
       "time": "09:00",
       "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-      "codActa": null
+      "codActa": "14227"
     },
     {
       "homeTeam": "DELAPIO-40 BAR DE VINOS",
@@ -123,11 +123,11 @@
     {
       "homeTeam": "FYSOL-POSTAS",
       "awayTeam": "SPORTING ARANJUEZ",
-      "homeGoals": null,
-      "awayGoals": null,
+      "homeGoals": 5,
+      "awayGoals": 2,
       "time": "10:30",
       "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-      "codActa": null
+      "codActa": "14229"
     },
     {
       "homeTeam": "CLUB ATLETICO DE ARANJUEZ",
@@ -435,12 +435,12 @@
         {
           "homeTeam": "ATLAS LEGENDS",
           "awayTeam": "NEWTEAM- SMT",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
+          "homeGoals": 0,
+          "awayGoals": 5,
+          "played": true,
           "time": "09:00",
           "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-          "codActa": null
+          "codActa": "14227"
         },
         {
           "homeTeam": "DELAPIO-40 BAR DE VINOS",
@@ -455,12 +455,12 @@
         {
           "homeTeam": "FYSOL-POSTAS",
           "awayTeam": "SPORTING ARANJUEZ",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
+          "homeGoals": 5,
+          "awayGoals": 2,
+          "played": true,
           "time": "10:30",
           "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-          "codActa": null
+          "codActa": "14229"
         },
         {
           "homeTeam": "CLUB ATLETICO DE ARANJUEZ",
