@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:36:49.260Z",
+  "generatedAt": "2026-12-20T19:39:41.961Z",
   "team": {
     "id": "1000030",
     "name": "SPORTING DE MADERASA - BAR JUANJO"
@@ -24,11 +24,11 @@
     {
       "homeTeam": "COSTA VERDE",
       "awayTeam": "J.C.R. - LA ESQUINITA DE SIMBA",
-      "homeGoals": null,
-      "awayGoals": null,
-      "time": "12:00",
+      "homeGoals": 8,
+      "awayGoals": 3,
+      "time": "12:05",
       "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-      "codActa": null
+      "codActa": "14217"
     },
     {
       "homeTeam": "AMG-ASESORIA JURIDICA- EXCAVACIONES TAJO",
@@ -87,11 +87,11 @@
     {
       "homeTeam": "ATLETICO PERU",
       "awayTeam": "IRT ARANJUEZ",
-      "homeGoals": null,
-      "awayGoals": null,
-      "time": "13:30",
+      "homeGoals": 2,
+      "awayGoals": 3,
+      "time": "13:45",
       "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-      "codActa": null
+      "codActa": "14226"
     },
     {
       "homeTeam": "ALBIRROJA",
@@ -345,12 +345,12 @@
         {
           "homeTeam": "COSTA VERDE",
           "awayTeam": "J.C.R. - LA ESQUINITA DE SIMBA",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
-          "time": "12:00",
+          "homeGoals": 8,
+          "awayGoals": 3,
+          "played": true,
+          "time": "12:05",
           "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-          "codActa": null
+          "codActa": "14217"
         },
         {
           "homeTeam": "AMG-ASESORIA JURIDICA- EXCAVACIONES TAJO",
@@ -415,12 +415,12 @@
         {
           "homeTeam": "ATLETICO PERU",
           "awayTeam": "IRT ARANJUEZ",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
-          "time": "13:30",
+          "homeGoals": 2,
+          "awayGoals": 3,
+          "played": true,
+          "time": "13:45",
           "venue": "ENRIQUE MORENO - F - Hierba Artificial",
-          "codActa": null
+          "codActa": "14226"
         },
         {
           "homeTeam": "ALBIRROJA",
