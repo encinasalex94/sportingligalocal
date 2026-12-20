@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:39:41.961Z",
+  "generatedAt": "2026-12-20T22:54:12.448Z",
   "team": {
     "id": "1000030",
     "name": "SPORTING DE MADERASA - BAR JUANJO"
@@ -60,11 +60,11 @@
     {
       "homeTeam": "GOLDEN F.C.",
       "awayTeam": "TORRENTE F.C",
-      "homeGoals": null,
-      "awayGoals": null,
+      "homeGoals": 5,
+      "awayGoals": 0,
       "time": "13:30",
       "venue": "ENRIQUE MORENO - B - Hierba Artificial",
-      "codActa": null
+      "codActa": "14221"
     },
     {
       "homeTeam": "CHESTERFIELD UNITED",
@@ -114,11 +114,11 @@
     {
       "homeTeam": "DELAPIO-40 BAR DE VINOS",
       "awayTeam": "NEW COTTON MEKASO MCS",
-      "homeGoals": null,
-      "awayGoals": null,
+      "homeGoals": 6,
+      "awayGoals": 1,
       "time": "10:30",
       "venue": "ENRIQUE MORENO - B - Hierba Artificial",
-      "codActa": null
+      "codActa": "14228"
     },
     {
       "homeTeam": "FYSOL-POSTAS",
@@ -132,11 +132,11 @@
     {
       "homeTeam": "CLUB ATLETICO DE ARANJUEZ",
       "awayTeam": "UNION CAFETERA",
-      "homeGoals": null,
-      "awayGoals": null,
+      "homeGoals": 2,
+      "awayGoals": 4,
       "time": "12:00",
       "venue": "ENRIQUE MORENO - B - Hierba Artificial",
-      "codActa": null
+      "codActa": "14230"
     },
     {
       "homeTeam": "EUROGALLO FC",
@@ -385,12 +385,12 @@
         {
           "homeTeam": "GOLDEN F.C.",
           "awayTeam": "TORRENTE F.C",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
+          "homeGoals": 5,
+          "awayGoals": 0,
+          "played": true,
           "time": "13:30",
           "venue": "ENRIQUE MORENO - B - Hierba Artificial",
-          "codActa": null
+          "codActa": "14221"
         },
         {
           "homeTeam": "CHESTERFIELD UNITED",
@@ -445,12 +445,12 @@
         {
           "homeTeam": "DELAPIO-40 BAR DE VINOS",
           "awayTeam": "NEW COTTON MEKASO MCS",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
+          "homeGoals": 6,
+          "awayGoals": 1,
+          "played": true,
           "time": "10:30",
           "venue": "ENRIQUE MORENO - B - Hierba Artificial",
-          "codActa": null
+          "codActa": "14228"
         },
         {
           "homeTeam": "FYSOL-POSTAS",
@@ -465,12 +465,12 @@
         {
           "homeTeam": "CLUB ATLETICO DE ARANJUEZ",
           "awayTeam": "UNION CAFETERA",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
+          "homeGoals": 2,
+          "awayGoals": 4,
+          "played": true,
           "time": "12:00",
           "venue": "ENRIQUE MORENO - B - Hierba Artificial",
-          "codActa": null
+          "codActa": "14230"
         },
         {
           "homeTeam": "EUROGALLO FC",
